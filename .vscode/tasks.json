@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+	  {
+		"type": "cppbuild",
+		"label": "C/C++: g++ build active file",
+		"command": "/usr/bin/g++",
+		"args": [
+		  "-fdiagnostics-color=always", // optional for better error coloring
+		  "-g",                          // optional, for debugging
+		  "${file}",                     // This uses the active file (add.cpp)
+		  "-o",                          
+		  "${fileDirname}/${fileBasenameNoExtension}" // Output as executable with the same name as the source
+		],
+		"options": {
+		  "cwd": "${fileDirname}"         // Sets the working directory to the file's location
+		},
+		"problemMatcher": ["$gcc"],        // To capture and show errors in the Problems panel
+		"group": {
+		  "kind": "build",
+		  "isDefault": true                // Makes this the default build task
+		},
+		"detail": "compiler: /usr/bin/g++"
+	  }
+	]
+  }
+  
